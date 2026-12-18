@@ -1,0 +1,4 @@
+STOCK PORTFOLIO TRACKER
+Stock Name: AAPL
+Quantity: 2
+Total Investment: 360
